@@ -35,6 +35,7 @@ dist/
 *.png
 seg_pred/
 !artifacts/figures/*.png
+!results/comparison.png
 
 # Cursor/IDE
 .cursor/
